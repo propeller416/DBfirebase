@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "26978738065",
+    "firebase_url": "https://bdtest-86414-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "bdtest-86414",
+    "storage_bucket": "bdtest-86414.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:26978738065:android:ffa9cbf4fb82bf99288430",
+        "android_client_info": {
+          "package_name": "com.example.bdtest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ4lTGACesYZeYPFqUIMy6iBdoz3BE0gY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
